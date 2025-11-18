@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Marvel Inbox</string>
+    <string name="navigation_drawer">Menú lateral</string>
+    <string name="navigation_rail">Barra de navegación</string>
+    <string name="navigation_bottom">Navegación inferior</string>
+    <string name="navigation_back">Atrás</string>
+    <string name="details_screen">Pantalla de detalles</string>
+    <string name="tab_inbox">Bandeja</string>
+    <string name="tab_sent">Enviados</string>
+    <string name="tab_drafts">Borradores</string>
+    <string name="tab_spam">Spam</string>
+    <string name="logo">Logo</string>
+
+    <string name="profile">Perfil</string>
+    <string name="reply">Responder</string>
+    <string name="reply_all">Responder a todos</string>
+    <string name="continue_composing">Seguir redactando</string>
+    <string name="delete">Eliminar</string>
+    <string name="move_to_inbox">Mover a bandeja</string>
+
+
+    <string name="account_4_first_name">Tony</string>
+    <string name="account_4_last_name">Stark</string>
+    <string name="account_4_email">ironman@marvel.com</string>
+
+    <string name="account_5_first_name">Natasha</string>
+    <string name="account_5_last_name">Romanoff</string>
+    <string name="account_5_email">blackwidow@marvel.com</string>
+
+    <string name="account_6_first_name">Peter</string>
+    <string name="account_6_last_name">Parker</string>
+    <string name="account_6_email">spiderman@marvel.com</string>
+
+    <string name="account_7_first_name">Stephen</string>
+    <string name="account_7_last_name">Strange</string>
+    <string name="account_7_email">doctorstrange@marvel.com</string>
+
+    <string name="account_8_first_name">Carol</string>
+    <string name="account_8_last_name">Danvers</string>
+    <string name="account_8_email">captainmarvel@marvel.com</string>
+
+    <string name="account_9_first_name">Nick</string>
+    <string name="account_9_last_name">Fury</string>
+    <string name="account_9_email">shield@marvel.com</string>
+
+    <string name="account_10_first_name">Wanda</string>
+    <string name="account_10_last_name">Maximoff</string>
+    <string name="account_10_email">scarletwitch@marvel.com</string>
+
+    <string name="account_11_first_name">Steve</string>
+    <string name="account_11_last_name">Rogers</string>
+    <string name="account_11_email">cap@marvel.com</string>
+
+    <string name="account_12_first_name">Bruce</string>
+    <string name="account_12_last_name">Banner</string>
+    <string name="account_12_email">hulk@marvel.com</string>
+
+    <string name="account_13_first_name">T Challa</string>
+    <string name="account_13_last_name">Wakanda</string>
+    <string name="account_13_email">blackpanther@marvel.com</string>
+
+    <string name="email_0_subject">¡Tu figura de Iron Man ha sido enviada!</string>
+    <string name="email_0_body">
+        La figura coleccionable de Iron Man ya está en camino.\n\nEstará llegando entre este jueves y el próximo martes. Si no la recibes antes del fin de semana, contáctanos para darte más detalles.\n\nGracias por ser parte del universo Marvel.
+    </string>
+    <string name="email_0_time">Hace 20 minutos</string>
+
+    <string name="email_1_subject">¿Maratón de películas este fin de semana?</string>
+    <string name="email_1_body">
+        Estaré por tu zona el sábado y pensé que podríamos ver algunas pelis de Marvel. ¿Qué tal si empezamos con "Avengers: Endgame"? ¡Hace siglos que no nos vemos!\n\nAh, y tengo chismes sobre Loki que te van a encantar.\n\nNos vemos pronto,\nPeter
+    </string>
+    <string name="email_1_time">Hace 40 minutos</string>
+
+    <string name="email_2_subject">Saludos desde París... ¡con Spider-Man!</string>
+    <string name="email_2_body">
+        Aquí van unas fotos increíbles del set de "Spider-Man: Lejos de Casa"...
+    </string>
+    <string name="email_2_time">Hace 1 hora</string>
+
+    <string name="email_3_subject">¿Reunión de fans de X-Men?</string>
+    <string name="email_3_body">
+        ¡Hola amigos!\n\nAyer me encontré con Jean Grey en una convención. ¡Después de 20 años!\n\nEstá organizando una reunión de fans de X-Men este otoño. Si puedes ir, haremos una maratón de películas y cosplay.\n\n¿Te apuntas?
+    </string>
+    <string name="email_3_time">Hace 2 horas</string>
+
+    <string name="email_4_subject">Viaje a Wakanda</string>
+    <string name="email_4_body">
+        Estaba pensando que podríamos planear un viaje temático de Marvel. Wakanda sería un gran destino (aunque ficticio, ¡soñar no cuesta nada!).\n\nTambién podríamos visitar locaciones reales de grabación como Atlanta o Nueva York.\n\n¿Te animas?
+    </string>
+    <string name="email_4_time">Hace 2 horas</string>
+
+    <string name="email_5_subject">Actualización de tu itinerario Marvel</string>
+    <string name="email_5_body" />
+    <string name="email_5_time">Hace 2 horas</string>
+
+    <string name="email_6_subject">Receta de Hulk</string>
+    <string name="email_6_body">
+        ¡Pastel de frambuesa gamma! Ideal para una noche de películas de Hulk. Rápido y delicioso.
+    </string>
+    <string name="email_6_time">Hace 2 horas</string>
+
+    <string name="email_7_subject">¡Entregado!</string>
+    <string name="email_7_body">
+        ¡Tu cómic de "Capitán América: Renacimiento" ya está en casa!
+    </string>
+    <string name="email_7_time">Hace 2 horas</string>
+
+    <string name="email_8_subject">¡Tu actualización de Marvel App ya está activa!</string>
+    <string name="email_8_body">
+        La versión 1.2.3 de tu app de Marvel ya está disponible para los testers.\n\nPuedes compartir el enlace desde tu consola de desarrollador para que empiecen a probarla.
+    </string>
+    <string name="email_8_time">Hace 3 horas</string>
+
+    <string name="email_9_subject">(Sin asunto)</string>
+    <string name="email_9_body">
+        Hola,\n\nSolo quería saber qué opinas del nuevo tráiler de "Deadpool 3"...
+    </string>
+    <string name="email_9_time">Hace 3 horas</string>
+
+    <string name="email_10_subject">Prueba Marvel Unlimited gratis</string>
+    <string name="email_10_body">
+        ¿Buscas los mejores cómics de Marvel? Con Marvel Unlimited puedes leer miles de historias épicas.\n\nDesde los clásicos de Stan Lee hasta las nuevas aventuras de Kamala Khan.
+    </string>
+    <string name="email_10_time">Hace 3 horas</string>
+
+    <string name="email_11_subject">¡Gana entradas para el estreno de "Avengers 5"!</string>
+    <string name="email_11_body">
+        ¡Has sido seleccionado para participar en nuestro sorteo exclusivo! Haz clic en el enlace para reclamar tus boletos.
+    </string>
+    <string name="email_11_time">Hace 3 horas</string>
+</resources>
